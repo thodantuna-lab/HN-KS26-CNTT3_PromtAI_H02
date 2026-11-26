@@ -4,7 +4,7 @@
 - **Mã đề:** 09
 - **Họ tên:** Trần Minh Quân
 - **Lớp:**CNTT3
-- **Link repository Pha1:**https://github.com/thodantuna-lab/HN-KS26-CNTT3_PromtAI_H02
+- **Link repository Pha1:**https://github.com/thodantuna-lab/HN-K26-CNTT3_PromtAI_H02
 
 > Pha 1 (70 phút đầu, KHÔNG dùng AI). Viết xong, kéo thả file này vào repository Pha1 trước mốc giờ giám thị công bố.
 
