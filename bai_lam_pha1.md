@@ -107,7 +107,7 @@ QUY TẮC TÍNH GIÁ
 **PROMPT**
 
 ```text
-Bạn là 1 chuyên gia hàng đầu về lĩnh vực chăm sóc khách hàng, công việc của bạn là đọc email khiếu nại khách hàng trong thẻ <email> và chắt lọc thông tin để chỉ trả về 1 đối tượng JSON với 4 trường đúng quy định {"loai_su_co": một trong "hong_san_pham" | "giao_tre" | "huong_dan" | "khac", "so_khach": số nguyên, "so_san_pham_bi_hong": số nguyên hoặc null, "tom_tat": "không quá 20 từ"} 
+Bạn là 1 chuyên gia hàng đầu về lĩnh vực chăm sóc khách hàng, công việc của bạn là đọc email khiếu nại khách hàng trong thẻ <email> và chắt lọc thông tin để chỉ trả về 1 đối tượng JSON với 4 trường đúng quy định {"loai_su_co": một trong "hong_san_pham" | "giao_tre" | "huong_dan" | "khac", "so_khach": số nguyên, "so_san_pham_bi_hong": số nguyên hoặc null, "tom_tat": "không quá 20 từ"}. chú ý tuyệt đối không được quá 20 từ tính cả cụm từ tóm tắt
 <email>
     Gia đình tôi 3 người học lớp nặn gốm ngày 01/11/2026, mỗi người làm 2 sản phẩm và đã trả phí nung, giao sản phẩm. Khi nhận hàng, có 5 sản phẩm bị nứt vỡ. Cô hướng dẫn rất nhiệt tình, tôi không có gì phàn nàn về người hướng dẫn. Tôi đề nghị xưởng giải quyết thỏa đáng.
 </email>
